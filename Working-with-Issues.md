@@ -1,0 +1,19 @@
+# Finding Issues to Work
+All open issues are listed on our project board : [https://github.com/inst-support-eng/panda-pto/projects/1](https://github.com/inst-support-eng/panda-pto/projects/1)
+* Issues un-assigned and listed in the the `To Do` on the project board are open for working. 
+* If you feel like you can work an issue in `To Do` or can help with an issue that in `In Progress` but is assigned to another member, please ping them asking them before starting work
+
+# Working Issues
+After assigning yourself an issue move the issue to `In Progress`.
+### Milestone issues 
+The Milestone _should_ have its own branch posted in the Milestone notes, if not / or you have the first issue regarding the Milestone, create a new branch with the naming convention of `new_branch_name` and post it into the Milestone.
+### Non- Milestone issues 
+Each issue should be assigned a Milestone. If the issue does not have a Milestone please ping the project owner to see where it should be located. 
+
+## Commits for Issues
+When you have completed work on an issue, be sure to link the commit / branch to the issue. 
+* Request a review. 
+* requests for review should contain a test plan in the comments of the issue (what the reviewer should test, and what the outcomes should be)
+* methods / functions/ classes should be accompanied by code comments, explaining what the code does and why it is present. this should also be included for non-obvious code.
+
+
