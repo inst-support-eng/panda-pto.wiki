@@ -8,7 +8,7 @@ After assigning yourself an issue move the issue to `In Progress`.
 ### Milestone issues 
 The Milestone _should_ have its own branch posted in the Milestone notes, if not / or you have the first issue regarding the Milestone, create a new branch with the naming convention of `new_branch_name` and post it into the Milestone.
 ### Non- Milestone issues 
-Each issue should be assigned a Milestone. If the issue does not have a Milestone please ping the project owner to see where it should be located. 
+Each issue should be assigned a Milestone. If the issue does not have a Milestone please ping the project owner to see where it should be located. If the issue is not part of a Milestone the naming of the branch should be `issue_number` for ease of auditing issues and commits/ branches
 
 ## Commits for Issues
 When you have completed work on an issue, be sure to link the commit / branch to the issue. 
