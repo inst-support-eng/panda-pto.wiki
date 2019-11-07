@@ -6,7 +6,9 @@ All open issues are listed on our project board : [https://github.com/inst-suppo
 # Working Issues
 After assigning yourself an issue move the issue to `In Progress`.
 ### Milestone issues 
-The Milestone _should_ have its own branch posted in the Milestone notes, if not / or you have the first issue regarding the Milestone, create a new branch with the naming convention of `new_branch_name` and post it into the Milestone.
+The milestone _should_ have its own branch posted in the milestone notes, if not / or you have the first issue regarding the milestone, create a new branch with the naming convention of `new_branch_name` and post it as well as the lead contributor on the milestone.
+
+For more information see [Milestones](https://github.com/inst-support-eng/panda-pto/wiki/Milestones)
 ### Non- Milestone issues 
 Each issue should be assigned a Milestone. If the issue does not have a Milestone please ping the project owner to see where it should be located. If the issue is not part of a Milestone the naming of the branch should be `issue_number` for ease of auditing issues and commits/ branches
 
