@@ -16,4 +16,10 @@ When you have completed work on an issue, be sure to link the commit / branch to
 * requests for review should contain a test plan in the comments of the issue (what the reviewer should test, and what the outcomes should be)
 * methods / functions/ classes should be accompanied by code comments, explaining what the code does and why it is present. this should also be included for non-obvious code.
 
+## Code Styling
+_Legacy code is slowly be migrated as needed when touching old files for new features / bug fixes._
 
+* Formatting for ruby should reflect what is in the rubocop.yml file, as well as following [RuboCop documentation](https://github.com/rubocop-hq/ruby-style-guide)
+* Javascript should follow [AirBnB's styleguide](https://github.com/airbnb/javascript)
+
+For any suggestions on styling for readability please reach out to @BlinkVonDoom or @merchang
