@@ -11,15 +11,15 @@ The Milestone _should_ have its own branch posted in the Milestone notes, if not
 Each issue should be assigned a Milestone. If the issue does not have a Milestone please ping the project owner to see where it should be located. If the issue is not part of a Milestone the naming of the branch should be `issue_number` for ease of auditing issues and commits/ branches
 
 ## Commits for Issues
-When you have completed work on an issue, be sure to link the commit / branch to the issue. 
-* Request a review. 
-* requests for review should contain a test plan in the comments of the issue (what the reviewer should test, and what the outcomes should be)
-* methods / functions/ classes should be accompanied by code comments, explaining what the code does and why it is present. this should also be included for non-obvious code.
+When you have completed work on an issue, be sure to link the commit / branch to the issue, and create a pull request for the issue. 
+
+For more information see [Submitting Pull Requests](https://github.com/inst-support-eng/panda-pto/wiki/Submitting-Pull-Requests)
 
 ## Code Styling
 _Legacy code is slowly be migrated as needed when touching old files for new features / bug fixes._
 
 * Formatting for ruby should reflect what is in the rubocop.yml file, as well as following [RuboCop documentation](https://github.com/rubocop-hq/ruby-style-guide)
 * Javascript should follow [AirBnB's styleguide](https://github.com/airbnb/javascript)
+* Methods / functions/ classes should be accompanied by code comments, explaining what the code does and why it is present. This should also be included for non-obvious code.
 
 For any suggestions on styling for readability please reach out to @BlinkVonDoom or @merchang
