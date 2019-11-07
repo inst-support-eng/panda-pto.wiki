@@ -1,4 +1,3 @@
-# Submitting a Pull Request.
 Now that you have taken an issue and assigned it to yourself. You have updated the code base and are ready to have it merged to master, now what? 
 
 ## Code Styling 
