@@ -31,3 +31,9 @@ Rspecs should tests any logic, routing, controllers, libs or anything else needi
 Selenium tests should test any UI dependent features like button clicking, links, html / css appearing, or something performed through the user interface.
 ### Manual
 Any additional tests that need to be ran manually should be included in the the noted of the Pull Request. 
+
+## Updating the README.md
+Any changes to the code that would change what is needed to set up Pando-PTO locally or needed to help run jobs or the such should be updated in the README as it is currently used as the installation and deploy guide.
+
+## Deploy Instructions 
+Any information needed for deploys should be added into the field as well.
