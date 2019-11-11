@@ -1,3 +1,5 @@
+tl;dr - see the [Pull Request template](https://github.com/inst-support-eng/panda-pto/blob/master/.github/pull_request_template.md)
+
 Now that you have taken an issue and assigned it to yourself. You have updated the code base and are ready to have it merged to master, now what? 
 
 ## Code Styling 
